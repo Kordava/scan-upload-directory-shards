@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scan-upload-directory-shards"
+description = "Scan Upload Directory Shards"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+scan-upload-directory-shards = "scan_upload_directory_shards:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["scan_upload_directory_shards"]
